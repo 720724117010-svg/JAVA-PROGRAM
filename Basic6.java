@@ -1,0 +1,18 @@
+class Basic6 {
+    public static void main(String[] args) {
+        String hex = "2A";
+
+        char last = hex.charAt(hex.length() - 1);
+
+        if (last == '0' || last == '2' ||
+            last == '4' || last == '6' ||
+            last == '8' || last == 'A' ||
+            last == 'C' || last == 'E' ||
+            last == 'a' || last == 'c' ||
+            last == 'e')
+
+            System.out.println("Even");
+        else
+            System.out.println("Odd");
+    }
+}
